@@ -1,0 +1,3504 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "6a2a73d1-d63e-4cf5-9e92-a3954ad13e07")
+	(paper "A3")
+	(title_block
+		(title "Maze Solver Robot")
+	)
+	(lib_symbols
+		(symbol "MazeRobot:Arduino_Mega2560"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 0 16.51 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Arduino_Mega2560"
+				(at 0 -16.51 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Arduino_Mega2560_0_1"
+				(rectangle
+					(start -30.48 13.97)
+					(end 30.48 -13.97)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "Arduino_Mega2560_1_1"
+				(pin passive line
+					(at 35.56 6.35 180)
+					(length 5.08)
+					(name "D5__PWM_->_ENA_(left)"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -35.56 10.16 0)
+					(length 5.08)
+					(name "5V"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5V"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 35.56 -1.27 180)
+					(length 5.08)
+					(name "D6__PWM_->_ENB_(right)"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -35.56 5.08 0)
+					(length 5.08)
+					(name "D18__TX1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "18"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -35.56 2.54 0)
+					(length 5.08)
+					(name "D19__RX1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "19"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 35.56 3.81 180)
+					(length 5.08)
+					(name "D22_->_IN1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "22"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 35.56 1.27 180)
+					(length 5.08)
+					(name "D23_->_IN2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "23"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 35.56 -3.81 180)
+					(length 5.08)
+					(name "D24_->_IN3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "24"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 35.56 -6.35 180)
+					(length 5.08)
+					(name "D25_->_IN4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "25"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -35.56 0 0)
+					(length 5.08)
+					(name "D36__(sensor_OUT1)"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "36"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -35.56 -2.54 0)
+					(length 5.08)
+					(name "D37__(sensor_OUT2)"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "37"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -35.56 -5.08 0)
+					(length 5.08)
+					(name "D38__(sensor_OUT3)"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "38"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -35.56 -7.62 0)
+					(length 5.08)
+					(name "D39__(sensor_OUT4)"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "39"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -35.56 -10.16 0)
+					(length 5.08)
+					(name "D40__(sensor_OUT5)"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "40"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -35.56 7.62 0)
+					(length 5.08)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "MazeRobot:Battery_3.7V"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "BT"
+				(at 0 7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Battery_3.7V"
+				(at 0 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Battery_3.7V_0_1"
+				(rectangle
+					(start -12.7 5.08)
+					(end 12.7 -5.08)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "Battery_3.7V_1_1"
+				(pin passive line
+					(at -17.78 1.27 0)
+					(length 5.08)
+					(name "+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 -1.27 0)
+					(length 5.08)
+					(name "-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "MazeRobot:Battery_3x3.7V"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "BT"
+				(at 0 7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Battery_3x3.7V"
+				(at 0 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Battery_3x3.7V_0_1"
+				(rectangle
+					(start -12.7 5.08)
+					(end 12.7 -5.08)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "Battery_3x3.7V_1_1"
+				(pin passive line
+					(at -17.78 1.27 0)
+					(length 5.08)
+					(name "+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 -1.27 0)
+					(length 5.08)
+					(name "-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "MazeRobot:DC_Motor"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "M"
+				(at 0 7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "DC_Motor"
+				(at 0 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "DC_Motor_0_1"
+				(rectangle
+					(start -10.16 5.08)
+					(end 10.16 -5.08)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "DC_Motor_1_1"
+				(pin passive line
+					(at -15.24 1.27 0)
+					(length 5.08)
+					(name "+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -15.24 -1.27 0)
+					(length 5.08)
+					(name "-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "MazeRobot:ESP32_DevKit"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 0 7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "ESP32_DevKit"
+				(at 0 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "ESP32_DevKit_0_1"
+				(rectangle
+					(start -20.32 5.08)
+					(end 20.32 -5.08)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "ESP32_DevKit_1_1"
+				(pin passive line
+					(at -25.4 1.27 0)
+					(length 5.08)
+					(name "GPIO16_(RX2)"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -25.4 -1.27 0)
+					(length 5.08)
+					(name "GPIO17_(TX2)"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 25.4 1.27 180)
+					(length 5.08)
+					(name "VIN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 25.4 -1.27 180)
+					(length 5.08)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "MazeRobot:IR_Sensor_Bar_5ch"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 0 13.97 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "IR_Sensor_Bar_5ch"
+				(at 0 -13.97 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "IR_Sensor_Bar_5ch_0_1"
+				(rectangle
+					(start -17.78 11.43)
+					(end 17.78 -11.43)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "IR_Sensor_Bar_5ch_1_1"
+				(pin passive line
+					(at 22.86 7.62 180)
+					(length 5.08)
+					(name "VCC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 22.86 5.08 180)
+					(length 5.08)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 22.86 2.54 180)
+					(length 5.08)
+					(name "OUT1_(far_left)"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 22.86 0 180)
+					(length 5.08)
+					(name "OUT2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 22.86 -2.54 180)
+					(length 5.08)
+					(name "OUT3_(centre)"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 22.86 -5.08 180)
+					(length 5.08)
+					(name "OUT4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 22.86 -7.62 180)
+					(length 5.08)
+					(name "OUT5_(far_right)"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "MazeRobot:L298N_Module"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 0 13.97 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "L298N_Module"
+				(at 0 -13.97 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "L298N_Module_0_1"
+				(rectangle
+					(start -25.4 11.43)
+					(end 25.4 -11.43)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "L298N_Module_1_1"
+				(pin passive line
+					(at -30.48 6.35 0)
+					(length 5.08)
+					(name "ENA"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -30.48 3.81 0)
+					(length 5.08)
+					(name "IN1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -30.48 1.27 0)
+					(length 5.08)
+					(name "IN2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -30.48 -1.27 0)
+					(length 5.08)
+					(name "IN3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -30.48 -3.81 0)
+					(length 5.08)
+					(name "IN4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -30.48 -6.35 0)
+					(length 5.08)
+					(name "ENB"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 30.48 7.62 180)
+					(length 5.08)
+					(name "+12V_(motor_supply_in)"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 30.48 5.08 180)
+					(length 5.08)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 30.48 2.54 180)
+					(length 5.08)
+					(name "+5V_(regulated_out)"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 30.48 0 180)
+					(length 5.08)
+					(name "OUT1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 30.48 -2.54 180)
+					(length 5.08)
+					(name "OUT2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 30.48 -5.08 180)
+					(length 5.08)
+					(name "OUT3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 30.48 -7.62 180)
+					(length 5.08)
+					(name "OUT4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "MazeRobot:R_10k"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 0 7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "R_10k"
+				(at 0 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R_10k_0_1"
+				(rectangle
+					(start -5.08 5.08)
+					(end 5.08 -5.08)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "R_10k_1_1"
+				(pin passive line
+					(at -10.16 0 0)
+					(length 5.08)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 10.16 0 180)
+					(length 5.08)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "MazeRobot:R_20k"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 0 7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "R_20k"
+				(at 0 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R_20k_0_1"
+				(rectangle
+					(start -5.08 5.08)
+					(end 5.08 -5.08)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "R_20k_1_1"
+				(pin passive line
+					(at -10.16 0 0)
+					(length 5.08)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 10.16 0 180)
+					(length 5.08)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(wire
+		(pts
+			(xy 70.16 200) (xy 77.78 200)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "02102b49-23be-4e85-9a61-86d3e1127ad4")
+	)
+	(wire
+		(pts
+			(xy 67.86 117.62) (xy 75.48 117.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "08670c46-6fca-42e6-b8d6-ff428e2ed0c4")
+	)
+	(wire
+		(pts
+			(xy 185.56 113.81) (xy 193.18 113.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0dbc4dc7-6bf1-4303-82cf-b661d11a16ae")
+	)
+	(wire
+		(pts
+			(xy 298.48 117.62) (xy 306.1 117.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0ed83f23-b555-4681-8c5e-46bf3ef3d26c")
+	)
+	(wire
+		(pts
+			(xy 237.52 103.65) (xy 229.9 103.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0f87265a-bf46-4f01-9bdf-3a6399edf603")
+	)
+	(wire
+		(pts
+			(xy 298.48 110) (xy 306.1 110)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "13a5db1d-aa65-4c5e-9a92-5dead0b8d354")
+	)
+	(wire
+		(pts
+			(xy 67.86 107.46) (xy 75.48 107.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "16e16eb3-06d9-46f5-9fab-34394f23b330")
+	)
+	(wire
+		(pts
+			(xy 124.6 213.73) (xy 116.98 213.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1a9406e1-fc51-40a0-814b-4598a1a48d58")
+	)
+	(wire
+		(pts
+			(xy 354.76 131.27) (xy 347.14 131.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "20981251-215f-449d-a511-b01704d68439")
+	)
+	(wire
+		(pts
+			(xy 237.52 108.73) (xy 229.9 108.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "216501d5-9e8a-4662-ba3f-ab117f4b6aaa")
+	)
+	(wire
+		(pts
+			(xy 114.44 117.62) (xy 106.82 117.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "21cb38b0-d69f-49b2-827f-3d3ee229340c")
+	)
+	(wire
+		(pts
+			(xy 354.76 93.73) (xy 347.14 93.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "21e6873f-4ab7-469d-b942-9bfae2441d41")
+	)
+	(wire
+		(pts
+			(xy 237.52 111.27) (xy 229.9 111.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2adcefe6-65ce-4704-b821-5f40d80b06ef")
+	)
+	(wire
+		(pts
+			(xy 114.44 112.54) (xy 106.82 112.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2b0f0616-37fd-4bdf-8ebd-d79faab4fc68")
+	)
+	(wire
+		(pts
+			(xy 298.48 102.38) (xy 306.1 102.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3336fc95-7dd6-4cfb-9ece-d22f25e2cc14")
+	)
+	(wire
+		(pts
+			(xy 298.48 112.54) (xy 306.1 112.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3ad3c4e7-f8da-49ef-b00f-87061cdc57d9")
+	)
+	(wire
+		(pts
+			(xy 114.44 110) (xy 106.82 110)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4087c3ca-6294-4205-98f4-dcb96b94e2c2")
+	)
+	(wire
+		(pts
+			(xy 354.76 96.27) (xy 347.14 96.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4fca4141-bae1-47e2-8c6c-d11f815f5a78")
+	)
+	(wire
+		(pts
+			(xy 70.16 225) (xy 77.78 225)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "55df7c22-9592-40e6-9c33-dbd3b1e7cc57")
+	)
+	(wire
+		(pts
+			(xy 298.48 107.46) (xy 306.1 107.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "683231de-b629-47f4-9c1a-3b2a63fae35d")
+	)
+	(wire
+		(pts
+			(xy 185.56 116.35) (xy 193.18 116.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6dfcb374-ce23-4263-ac63-c86b50eff13b")
+	)
+	(wire
+		(pts
+			(xy 114.44 115.08) (xy 106.82 115.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6f8a63dc-4a9b-4a71-8dcc-5fd2ae9cb1f9")
+	)
+	(wire
+		(pts
+			(xy 185.56 108.73) (xy 193.18 108.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "717f2ad7-8de6-4921-9e89-edcd37eb0604")
+	)
+	(wire
+		(pts
+			(xy 298.48 104.92) (xy 306.1 104.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "76aca2f5-a699-4012-9c29-7cf1deeedb96")
+	)
+	(wire
+		(pts
+			(xy 114.44 104.92) (xy 106.82 104.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7ed93b82-a876-4830-8723-1572830c2503")
+	)
+	(wire
+		(pts
+			(xy 114.44 99.84) (xy 106.82 99.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8234fbb1-a81e-41eb-a20f-6784802cbb56")
+	)
+	(wire
+		(pts
+			(xy 185.56 106.19) (xy 193.18 106.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "89789916-45da-4d6b-b6bd-0a96978d155f")
+	)
+	(wire
+		(pts
+			(xy 175.4 216.27) (xy 183.02 216.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8d4f52b6-69c3-461d-ac24-7831309929df")
+	)
+	(wire
+		(pts
+			(xy 237.52 116.35) (xy 229.9 116.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8e46c937-9189-4783-878d-d6c015744a31")
+	)
+	(wire
+		(pts
+			(xy 175.4 213.73) (xy 183.02 213.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8edb83f9-4fda-4bf4-ae10-fe80b10a4bf1")
+	)
+	(wire
+		(pts
+			(xy 250.22 223.73) (xy 242.6 223.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "911810b1-a82c-40e3-9ddf-af506c74a8ee")
+	)
+	(wire
+		(pts
+			(xy 352.22 176.27) (xy 344.6 176.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9420f951-271a-45d1-873a-a8e8757e27ee")
+	)
+	(wire
+		(pts
+			(xy 67.86 110) (xy 75.48 110)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "963fb256-76f2-4c71-9f96-824e54a8c12a")
+	)
+	(wire
+		(pts
+			(xy 354.76 128.73) (xy 347.14 128.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "977e480b-3879-469e-8769-214a5837916c")
+	)
+	(wire
+		(pts
+			(xy 185.56 103.65) (xy 193.18 103.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9ac9d17f-921e-49bc-a9a8-73e2afc482e3")
+	)
+	(wire
+		(pts
+			(xy 49.84 225) (xy 42.22 225)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a082b89d-af82-4b95-9a0a-7befe32feda7")
+	)
+	(wire
+		(pts
+			(xy 250.22 226.27) (xy 242.6 226.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a8bbb994-4337-4ffd-813f-d00371702ef3")
+	)
+	(wire
+		(pts
+			(xy 237.52 113.81) (xy 229.9 113.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a998f1ec-4e51-4794-820d-e5d8caa9c572")
+	)
+	(wire
+		(pts
+			(xy 237.52 106.19) (xy 229.9 106.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b536d9bb-da46-49d1-bf95-6de24f0ad1b5")
+	)
+	(wire
+		(pts
+			(xy 298.48 115.08) (xy 306.1 115.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bb61a819-cd0a-451e-a66d-bd8f28a50ca3")
+	)
+	(wire
+		(pts
+			(xy 49.84 200) (xy 42.22 200)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bd053342-8a63-4459-a88a-db9dbe6fb822")
+	)
+	(wire
+		(pts
+			(xy 67.86 104.92) (xy 75.48 104.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "be941bb2-8549-4a9b-b4cb-bfbc9798ae7e")
+	)
+	(wire
+		(pts
+			(xy 114.44 102.38) (xy 106.82 102.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c09c40a9-20ac-423f-b372-254314b3ec01")
+	)
+	(wire
+		(pts
+			(xy 67.86 102.38) (xy 75.48 102.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c478e434-5385-46d0-a7af-669954b31aa9")
+	)
+	(wire
+		(pts
+			(xy 352.22 173.73) (xy 344.6 173.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c4b452d7-ea28-4e27-9356-c30de4e6b9f6")
+	)
+	(wire
+		(pts
+			(xy 114.44 107.46) (xy 106.82 107.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c747c0f9-a034-452b-815d-d93eecd5cafe")
+	)
+	(wire
+		(pts
+			(xy 124.6 216.27) (xy 116.98 216.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cd5a9257-a494-4794-a9e0-22fd4b35945e")
+	)
+	(wire
+		(pts
+			(xy 67.86 115.08) (xy 75.48 115.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d5a9b250-3d82-42bf-b434-bd71c9f54a4a")
+	)
+	(wire
+		(pts
+			(xy 185.56 111.27) (xy 193.18 111.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f57221a6-1235-4824-a61c-ef54b181ec9e")
+	)
+	(wire
+		(pts
+			(xy 67.86 112.54) (xy 75.48 112.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "faa71bf5-8809-4ed3-ae4f-dd9e416a06b7")
+	)
+	(wire
+		(pts
+			(xy 114.44 120.16) (xy 106.82 120.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fc5b6626-0829-4669-b1e2-b045079d501d")
+	)
+	(label "VBAT_ESP"
+		(at 183.02 213.73 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "09752659-8f50-4d06-9069-2d44a7229dc0")
+	)
+	(label "+5V"
+		(at 106.82 99.84 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "113f5991-d509-4248-bd17-ea995606a46c")
+	)
+	(label "GND"
+		(at 306.1 104.92 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "23d86d2f-8aa3-438b-9f05-9238270ce66d")
+	)
+	(label "S3"
+		(at 75.48 112.54 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2cdde233-bd44-4d96-83fa-5481ab593db5")
+	)
+	(label "ESP_RX_3V3"
+		(at 42.22 225 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "2edae753-1101-4334-9a6f-236d606f61c5")
+	)
+	(label "S2"
+		(at 106.82 112.54 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "31a0f3de-ea1d-4916-a35a-6c892b9703bf")
+	)
+	(label "VBAT_3S"
+		(at 306.1 102.38 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3464c4bd-7eb1-46c5-9cb9-61254df85ef3")
+	)
+	(label "MA_P"
+		(at 306.1 110 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "356979d2-edc0-40b5-ba88-b337965868b1")
+	)
+	(label "VBAT_ESP"
+		(at 242.6 223.73 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "453485a2-e026-4ddc-a2fd-42883424ad1a")
+	)
+	(label "ENA"
+		(at 193.18 103.65 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4e0b46e8-1311-49dd-825b-aadd75c583a7")
+	)
+	(label "GND"
+		(at 344.6 176.27 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "5b2f0fd5-8a04-456a-a22e-2d8a726bab74")
+	)
+	(label "IN1"
+		(at 229.9 106.19 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "5c0828b2-7f0b-48f8-bfad-69efde69d3c1")
+	)
+	(label "ENB"
+		(at 229.9 116.35 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "6ee0624d-1498-4eac-930b-455592d55820")
+	)
+	(label "+5V"
+		(at 75.48 102.38 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7764a780-1afa-4c50-bdec-fe5ae82b44ab")
+	)
+	(label "S4"
+		(at 106.82 117.62 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "780368f2-b154-43ff-81e0-8e67fcf2f066")
+	)
+	(label "MEGA_TX1"
+		(at 42.22 200 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "7e30d1b6-7def-41d3-8f6e-d973e9956821")
+	)
+	(label "ESP_RX_3V3"
+		(at 116.98 213.73 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "8ab8f73b-590d-424c-b0c7-edb143beab20")
+	)
+	(label "IN2"
+		(at 229.9 108.73 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "8af7c7f4-47cc-41ae-b27d-283737935f12")
+	)
+	(label "ENB"
+		(at 193.18 111.27 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "92272eac-a743-4fff-a8b6-af74cd502cb5")
+	)
+	(label "MB_N"
+		(at 306.1 117.62 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "92aa1d41-a42e-449e-8461-55e3cc864b37")
+	)
+	(label "S5"
+		(at 75.48 117.62 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "93ed6238-4ea3-400e-ae51-d8e390b42d1a")
+	)
+	(label "IN3"
+		(at 193.18 113.81 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "95d6f757-1f65-42ec-a4e4-b9c5d935b9f7")
+	)
+	(label "S5"
+		(at 106.82 120.16 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "96854591-d656-4c32-a625-162ecffc4f9c")
+	)
+	(label "GND"
+		(at 75.48 104.92 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "98a5799d-0c79-4244-a303-3185ac8cd282")
+	)
+	(label "GND"
+		(at 242.6 226.27 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "98c802fa-a4de-40ee-9fd5-15a9bd4b4027")
+	)
+	(label "ESP_RX_3V3"
+		(at 77.78 200 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "99587b13-dd6f-40fa-9240-2f832cfa1931")
+	)
+	(label "S3"
+		(at 106.82 115.08 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "99dc8f5d-b1f7-4dfc-ad86-4fdda93c20d7")
+	)
+	(label "VBAT_3S"
+		(at 344.6 173.73 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "9ef6c78f-0861-4fb8-9397-de43cbf45a19")
+	)
+	(label "MA_N"
+		(at 347.14 96.27 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "a051b574-9756-4bfe-8965-948602f6994a")
+	)
+	(label "MB_P"
+		(at 306.1 115.08 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a326e2e1-43fc-4bf3-adab-aab25f4bfa2c")
+	)
+	(label "MB_P"
+		(at 347.14 128.73 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "ac03e149-bbfc-4e78-ab56-109980940e86")
+	)
+	(label "GND"
+		(at 106.82 102.38 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "af94e435-e83e-4e2f-b94b-61398c7fc535")
+	)
+	(label "ESP_TX"
+		(at 106.82 107.46 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "b15f9ff8-02dd-4f27-a1ed-cf95b63e853c")
+	)
+	(label "S2"
+		(at 75.48 110 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ba230bbb-f2b8-402b-a65f-0c160fe19961")
+	)
+	(label "IN4"
+		(at 193.18 116.35 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "bc834376-214e-420f-91b4-18459cda48f8")
+	)
+	(label "GND"
+		(at 183.02 216.27 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "bd7027dc-0dad-4157-97fb-ef805ba260f2")
+	)
+	(label "MA_P"
+		(at 347.14 93.73 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "be9bda94-a299-4c33-9dab-4825b617abd3")
+	)
+	(label "GND"
+		(at 77.78 225 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c3cd36c1-f1dd-4c8a-99e8-859969153081")
+	)
+	(label "MEGA_TX1"
+		(at 106.82 104.92 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "c472c05d-9827-4eea-8c4e-a7b607cca373")
+	)
+	(label "S1"
+		(at 75.48 107.46 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d1771a28-6de5-4fea-acce-9d5f824fabf3")
+	)
+	(label "S4"
+		(at 75.48 115.08 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d4ee60db-caaf-4c33-98f5-23dd5e191db9")
+	)
+	(label "S1"
+		(at 106.82 110 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "d715cea6-1edd-4737-91ee-9b4fd66c708b")
+	)
+	(label "IN2"
+		(at 193.18 108.73 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d9faedb2-4b98-465f-8481-d83d1c546471")
+	)
+	(label "+5V"
+		(at 306.1 107.46 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "dfd10de4-eba0-4240-8cc8-c804e9b21fdb")
+	)
+	(label "ESP_TX"
+		(at 116.98 216.27 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "e088f724-37a7-464b-a9ae-8f955cdca5a3")
+	)
+	(label "IN4"
+		(at 229.9 113.81 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "e19b0bee-06ff-4029-8be9-bee68b4886c2")
+	)
+	(label "IN3"
+		(at 229.9 111.27 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "e23cd7d8-6cda-4b61-8f41-4e8224468c2d")
+	)
+	(label "MA_N"
+		(at 306.1 112.54 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e72b082c-6163-404c-a663-775cc61861ff")
+	)
+	(label "MB_N"
+		(at 347.14 131.27 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "e95f3faa-1ba0-4683-86c9-7e29873e1771")
+	)
+	(label "IN1"
+		(at 193.18 106.19 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ebe58e8f-f5f7-4adb-97c0-a911702373ee")
+	)
+	(label "ENA"
+		(at 229.9 103.65 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "fea07de2-e306-433a-b9be-f9404d2c1387")
+	)
+	(symbol
+		(lib_id "MazeRobot:R_10k")
+		(at 60 200 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "07f83a86-c211-435d-b84b-9a220a34420c")
+		(property "Reference" "R1"
+			(at 60 192.38 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 60 207.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 60 200 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 60 200 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 60 200 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ed617ef0-9585-43ed-b44b-08fa8dc2383a")
+		)
+		(pin "2"
+			(uuid "7910e319-bd2c-433c-9980-6382e7566241")
+		)
+		(instances
+			(project "MazeRobot"
+				(path "/6a2a73d1-d63e-4cf5-9e92-a3954ad13e07"
+					(reference "R1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "MazeRobot:DC_Motor")
+		(at 370 95 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1035aa9a-34c7-48f8-badb-35a56250e4a3")
+		(property "Reference" "M1"
+			(at 370 87.38 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Left motors"
+			(at 370 102.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 370 95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 370 95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 370 95 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a32d83d8-7200-4598-8e0d-dbe2a473e3f2")
+		)
+		(pin "2"
+			(uuid "b7ad9152-8b52-4f3b-93f3-7fd85c7849c1")
+		)
+		(instances
+			(project "MazeRobot"
+				(path "/6a2a73d1-d63e-4cf5-9e92-a3954ad13e07"
+					(reference "M1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "MazeRobot:DC_Motor")
+		(at 370 130 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "50285cff-3a34-423c-84c3-26cff2fe4879")
+		(property "Reference" "M2"
+			(at 370 122.38 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Right motors"
+			(at 370 137.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 370 130 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 370 130 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 370 130 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2ee8c898-42e5-4471-bfbe-0af6bc08e879")
+		)
+		(pin "2"
+			(uuid "62222853-5882-4604-9722-60a56b44e976")
+		)
+		(instances
+			(project "MazeRobot"
+				(path "/6a2a73d1-d63e-4cf5-9e92-a3954ad13e07"
+					(reference "M2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "MazeRobot:IR_Sensor_Bar_5ch")
+		(at 45 110 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "53d1c2cf-b0c1-48b8-bc50-df9e8ac01b29")
+		(property "Reference" "U4"
+			(at 45 96.03 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "IR line sensor 5channel"
+			(at 45 123.97 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 45 110 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 45 110 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 45 110 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7ca48920-23ad-4dea-830f-61edf3523233")
+		)
+		(pin "2"
+			(uuid "4b1631a9-0890-42ff-b58d-aed38a383299")
+		)
+		(pin "3"
+			(uuid "7a666995-34d3-4f91-88a6-e70e14b55595")
+		)
+		(pin "4"
+			(uuid "355e4bca-415c-4bcc-8344-0f1f23168516")
+		)
+		(pin "5"
+			(uuid "c1b08a9c-4381-49ac-88a3-860903183136")
+		)
+		(pin "6"
+			(uuid "a1341b88-2491-4f44-92fd-90adb974c65a")
+		)
+		(pin "7"
+			(uuid "1b890a60-aee6-4116-8b21-b5b21ee11c1d")
+		)
+		(instances
+			(project "MazeRobot"
+				(path "/6a2a73d1-d63e-4cf5-9e92-a3954ad13e07"
+					(reference "U4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "MazeRobot:Arduino_Mega2560")
+		(at 150 110 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7bc82a57-8162-4549-855b-422b9f8bdf26")
+		(property "Reference" "U1"
+			(at 150 93.49 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Arduino Mega 2560"
+			(at 150 126.51 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 150 110 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 150 110 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 150 110 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "5V"
+			(uuid "90b8d5e5-c99e-40f2-aa9c-877854281d7d")
+		)
+		(pin "GND"
+			(uuid "5032ea5e-c984-4f1e-931a-bd56eccff083")
+		)
+		(pin "18"
+			(uuid "46a56938-7a69-484b-b8e7-b517d2693e73")
+		)
+		(pin "19"
+			(uuid "7f5c2f15-9fda-4d00-883a-6ea719146af6")
+		)
+		(pin "36"
+			(uuid "e99eb910-bfe2-42d0-a4ff-3c0c1826d35c")
+		)
+		(pin "37"
+			(uuid "249ab159-7aed-43de-b8cb-18fd82a12888")
+		)
+		(pin "38"
+			(uuid "322f23ff-311c-4766-b6bc-37471e278c23")
+		)
+		(pin "39"
+			(uuid "dbd98845-1111-43c1-bc7f-0e516b4b763b")
+		)
+		(pin "40"
+			(uuid "e58ac286-0542-4671-b6e2-5773bcd2d5b7")
+		)
+		(pin "5"
+			(uuid "741d9e15-f0ac-4dfd-b395-c31eb0b3c7b7")
+		)
+		(pin "22"
+			(uuid "9a7ae27a-ab7e-4db0-9ce0-07b687bb5ce8")
+		)
+		(pin "23"
+			(uuid "76bce80a-d320-4af2-88d5-da229402c0be")
+		)
+		(pin "6"
+			(uuid "7483312a-2567-4eb0-80ff-656e82eb7532")
+		)
+		(pin "24"
+			(uuid "2c6c7779-f830-4f84-b316-bb692cc26ea7")
+		)
+		(pin "25"
+			(uuid "beb6300d-1ed7-405e-9b43-5d8a47261cd0")
+		)
+		(instances
+			(project "MazeRobot"
+				(path "/6a2a73d1-d63e-4cf5-9e92-a3954ad13e07"
+					(reference "U1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "MazeRobot:R_20k")
+		(at 60 225 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "88a769f1-991d-480d-880e-26ca3cad0d32")
+		(property "Reference" "R2"
+			(at 60 217.38 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "20k"
+			(at 60 232.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 60 225 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 60 225 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 60 225 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "05e77535-9001-4c67-a2e8-1b74eac6af41")
+		)
+		(pin "2"
+			(uuid "41ffd482-8f6d-4e3e-bdf3-0ccf0a60647e")
+		)
+		(instances
+			(project "MazeRobot"
+				(path "/6a2a73d1-d63e-4cf5-9e92-a3954ad13e07"
+					(reference "R2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "MazeRobot:ESP32_DevKit")
+		(at 150 215 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "99c4c8b3-f49e-48a3-a4c5-aacf6f383702")
+		(property "Reference" "U3"
+			(at 150 207.38 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "ESP32"
+			(at 150 222.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 150 215 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 150 215 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 150 215 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "efd83698-0c27-4ec8-8ce6-908be795ab26")
+		)
+		(pin "2"
+			(uuid "7c559828-ec23-4296-9169-4d43dfa661e3")
+		)
+		(pin "3"
+			(uuid "54257ce6-8425-446f-b73b-25ae2629bdf8")
+		)
+		(pin "4"
+			(uuid "465972ea-300b-41ef-b594-dc97747f1ecf")
+		)
+		(instances
+			(project "MazeRobot"
+				(path "/6a2a73d1-d63e-4cf5-9e92-a3954ad13e07"
+					(reference "U3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "MazeRobot:Battery_3.7V")
+		(at 268 225 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b5d9d6b5-aa4c-4fa3-b8c8-49bf022aaf5f")
+		(property "Reference" "BT2"
+			(at 268 217.38 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "3.7 V battery for esp32"
+			(at 268 232.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 268 225 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 268 225 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 268 225 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "89048781-183f-4375-b8a1-3573914d567e")
+		)
+		(pin "2"
+			(uuid "eba87095-0c4d-49e6-af93-8c4a353261f8")
+		)
+		(instances
+			(project "MazeRobot"
+				(path "/6a2a73d1-d63e-4cf5-9e92-a3954ad13e07"
+					(reference "BT2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "MazeRobot:L298N_Module")
+		(at 268 110 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "bd94d065-ad96-4ccd-993a-bc629992a083")
+		(property "Reference" "U2"
+			(at 268 96.03 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "L298N motor driver module"
+			(at 268 123.97 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 268 110 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 268 110 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 268 110 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1aeb20a5-be26-4b99-a481-227eb0a3d36c")
+		)
+		(pin "2"
+			(uuid "a84f136d-9324-447a-8b8c-28404e3a37e0")
+		)
+		(pin "3"
+			(uuid "94622576-e5bc-41d9-acc0-279941cb56da")
+		)
+		(pin "4"
+			(uuid "1f258ed0-befb-4d1c-b8f2-388ab27a80be")
+		)
+		(pin "5"
+			(uuid "9137003d-3aa0-4b6b-9231-d6d44fbd7f48")
+		)
+		(pin "6"
+			(uuid "e2346df6-2c4f-4ada-a938-3a450ed7dca6")
+		)
+		(pin "7"
+			(uuid "5bb9a4ea-09ca-40fc-b22b-50af8c74b515")
+		)
+		(pin "8"
+			(uuid "4d31b8c3-a9f8-4962-b150-41de464c3dab")
+		)
+		(pin "9"
+			(uuid "0802fb56-c85f-47c9-9dff-8051c8bf7172")
+		)
+		(pin "10"
+			(uuid "cfef2c40-6dc8-4a29-a849-290ae44beda8")
+		)
+		(pin "11"
+			(uuid "cb060a34-4313-497b-af49-6f5c667f965e")
+		)
+		(pin "12"
+			(uuid "ed701703-b3f0-48a8-9074-800afee4ca5b")
+		)
+		(pin "13"
+			(uuid "ff4453ed-92bb-4ccd-8c8f-552dcd5599eb")
+		)
+		(instances
+			(project "MazeRobot"
+				(path "/6a2a73d1-d63e-4cf5-9e92-a3954ad13e07"
+					(reference "U2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "MazeRobot:Battery_3x3.7V")
+		(at 370 175 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c5a617bc-b44c-49cb-8acd-06cee1c20551")
+		(property "Reference" "BT1"
+			(at 370 167.38 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "3 x 3.7 V battery for arduino + motors"
+			(at 370 182.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 370 175 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 370 175 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 370 175 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fb815c52-a4ad-4438-830e-92ec4f808ed2")
+		)
+		(pin "2"
+			(uuid "6f64a391-65f8-49ba-8d1a-f4e46abd95da")
+		)
+		(instances
+			(project "MazeRobot"
+				(path "/6a2a73d1-d63e-4cf5-9e92-a3954ad13e07"
+					(reference "BT1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
