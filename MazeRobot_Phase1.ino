@@ -4,42 +4,11 @@
 //  EXPLORE the whole unknown maze -> build a graph map -> confirm exploration is
 //  complete -> compute the SHORTEST path start->finish -> drive back to the start ->
 //  DRIVE the shortest path to the finish.   (BLE / PC app not included yet.)
+//  PC map viewer: maze_viewer.py draws the map live from the '@' telemetry lines
 //
 //  Hardware : Arduino Mega 2560, L298N, 4 DC motors (skid steer), 5-ch digital IR bar,
-//             NO wheel encoders. Pins and orientation flags are unchanged from Phase 0.
+//             NO wheel encoders. Pins and orientation flags are unchanged from Phase 0. + ESP32 as bluetooth bridge
 //  Track    : 3 cm black line on white, 90-degree turns only, 10 cm radius circles.
-//
-//  ---------------------------------------------------------------------------
-//  TWO-LEVEL FINITE STATE MACHINE
-//
-//  Mission FSM (what the robot is trying to achieve)        variable: mission_
-//    NONE --start circle held 2 s / 't'--> EXPLORING
-//    EXPLORING    --node has no unexplored exit--------> BACKTRACKING
-//    BACKTRACKING --reached a node with an unexplored exit--> EXPLORING
-//    EXPLORING/BACKTRACKING --no unexplored exit anywhere--> (shortest path computed)
-//                 --> RETURNING (or straight to WAIT if already on the start circle)
-//    RETURNING    --arrived on start circle--> (motion WAIT_SOLVE, 3 s) --> SOLVING
-//    SOLVING      --arrived on finish circle--> DONE
-//    any active mission --navigation / map error--> FAULT (robot stopped, map kept)
-//
-//  Motion FSM (what the wheels are doing, ticked at 250 Hz)  variable: motion_
-//    IDLE / STOPPED --auto-start--> LEAVE_START --> FOLLOW_LINE
-//    FOLLOW_LINE   --branch pattern / line ended--> APPROACH_NODE
-//    FOLLOW_LINE   --line only on an outer sensor--> TURNING(edge)  (recentre or corner)
-//    APPROACH_NODE --solid black disc--> [node event]
-//    APPROACH_NODE --crossed the junction--> [node event]  or  TURNING(dead end)
-//    [node event] = identify node, update map, choose exit  (one control tick), then
-//                   FOLLOW_LINE (straight) | TURNING(node / circle U-turn) | WAIT_SOLVE | STOPPED
-//    TURNING       --middle sensors counted the right line--> FOLLOW_LINE / [node event]
-//    every moving state has a timeout or distance limit --> FAULT
-//
-//  PC map viewer: maze_viewer.py draws the map live from the '@' telemetry lines
-//  (see sendTelemetry / MazeMap::emit*). Turn it off with APP_TELEMETRY = false.
-//
-//  Serial 115200 (USB, and the HC-05 Bluetooth module on Serial1 - both work at the same time):
-//    t train (new map)   r resume training on existing map   g go: solve now
-//    x stop   s sensor monitor   m motor test   p print map   o print route
-//    w save map to EEPROM   l load map from EEPROM   c clear map   h help
 // =============================================================================
 #include <Arduino.h>
 #include <EEPROM.h>
@@ -69,6 +38,10 @@ const int16_t SPEED_CREEP = 12, SPEED_TURN = 60;            // creep = speed ove
                                                             // FASTER than the cruise 12 (PWM 74 vs 64): the sensors flipped
                                                             // too quickly exactly at the junctions. Now the same as cruise.
 const int16_t MOTOR_DEADBAND = 55;                          // PWM below which the motors only hum
+const int16_t KICK_PWM = 124;                               // a wheel that starts from standstill gets at least this PWM ...
+const uint16_t KICK_MS = 70;                                // ... for this long: static friction is higher than running
+                                                            // friction, so PWM ~64 only HUMS when the robot starts from rest
+                                                            // (after every turn / brake) and needed a push by hand
 
 // ---- PID on the line position (-2 far left .. +2 far right, in sensor pitches)
 const float PID_KP = 15.0f, PID_KI = 0.0f, PID_KD = 0.3f;
@@ -287,10 +260,14 @@ public:
     drive(0, 0);
   }
   void drive(int16_t l, int16_t r) {             // signed PWM per side
-    left_  = constrain(l, -255, 255);
-    right_ = constrain(r, -255, 255);
-    write(SWAP_MOTOR_SIDES ? 1 : 0, LEFT_MOTOR_REVERSED ? -left_ : left_);
-    write(SWAP_MOTOR_SIDES ? 0 : 1, RIGHT_MOTOR_REVERSED ? -right_ : right_);
+    const int16_t nl = constrain(l, -255, 255), nr = constrain(r, -255, 255);
+    const uint32_t now = millis();
+    if (left_  == 0 && nl != 0) kickLeftUntil_  = now + KICK_MS;     // starting from standstill: kick-start
+    if (right_ == 0 && nr != 0) kickRightUntil_ = now + KICK_MS;
+    left_ = nl;
+    right_ = nr;
+    write(SWAP_MOTOR_SIDES ? 1 : 0, LEFT_MOTOR_REVERSED ? -left_ : left_,   int32_t(kickLeftUntil_ - now) > 0);
+    write(SWAP_MOTOR_SIDES ? 0 : 1, RIGHT_MOTOR_REVERSED ? -right_ : right_, int32_t(kickRightUntil_ - now) > 0);
   }
   void brake() {                                 // L298N fast stop: both inputs HIGH
     left_ = right_ = 0;
@@ -315,12 +292,15 @@ public:
   }
 
 private:
-  static void write(uint8_t ch, int16_t s) {
+  static void write(uint8_t ch, int16_t s, bool kick) {
     const int16_t e = effective(s);
+    int16_t m = e < 0 ? -e : e;
+    if (kick && s != 0 && m < KICK_PWM) m = KICK_PWM;
     digitalWrite(MOTOR_PINS[ch][1], s > 0);
     digitalWrite(MOTOR_PINS[ch][2], s < 0);
-    analogWrite(MOTOR_PINS[ch][0], e < 0 ? -e : e);
+    analogWrite(MOTOR_PINS[ch][0], m);
   }
+  uint32_t kickLeftUntil_ = 0, kickRightUntil_ = 0;
   int16_t left_ = 0, right_ = 0;
 };
 
